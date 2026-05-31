@@ -1,0 +1,6 @@
+{
+  "name": "HasteConvert",
+  "description": "Blazing fast universal file conversion toolkit with over 50 pipelines.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
